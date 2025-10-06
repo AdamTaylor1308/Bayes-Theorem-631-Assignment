@@ -59,3 +59,20 @@ You'll fill in the cells in the notebook. Focus on:
 - The power of simulations when dealing with probabilities.
 
 Have fun!
+
+## Feedback 
+
+Instead of doing 
+```
+_, _, _, _, posterior = simulate_test(prevalence = .05, n = N)
+pstr.append(posterior)
+```
+do something like 
+```
+results = simulate_test(prevalence = .05, n = N)
+pstr.append(results["posterior"])
+```
+
+Tuple unpacking works for lists and tuples because they are ordered. Dictionaries are not ordered, so you can't reliably pull out the elements of a dictionary this way. 
+
+I _think_ that's the only issue, but there may be others I'm not spotting. When you're done you should get a nice normal-shaped distribution. 
