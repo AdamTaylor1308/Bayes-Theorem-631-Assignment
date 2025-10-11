@@ -76,3 +76,7 @@ pstr.append(results["posterior"])
 Tuple unpacking works for lists and tuples because they are ordered. Dictionaries are not ordered, so you can't reliably pull out the elements of a dictionary this way. 
 
 I _think_ that's the only issue, but there may be others I'm not spotting. When you're done you should get a nice normal-shaped distribution. 
+
+## Feedback 2
+
+Nice work, this one is done. 
